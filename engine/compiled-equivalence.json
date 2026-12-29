@@ -1,0 +1,104 @@
+{
+  "comparison": "New compilations of measured source and release installed source in the same pinned image; not a comparison with historical measured binaries.",
+  "gpu_used": false,
+  "target": "sm_103a",
+  "section": ".nv_fatbin",
+  "compiler": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2026 NVIDIA Corporation\nBuilt on Mon_Aug_03_13:24:11_PDT_2026\nCuda compilation tools, release 13.4, V13.4.59\nBuild cuda_13.4.r13.4/compiler.38657139_0\n",
+  "all_identical": true,
+  "kernels": [
+    {
+      "kernel": "ptx_mxfp8_mlp_v4.cu",
+      "flags": [
+        "-O3",
+        "-std=c++20",
+        "-Xcompiler",
+        "-fPIC",
+        "-shared",
+        "-gencode",
+        "arch=compute_103a,code=sm_103a",
+        "--use_fast_math"
+      ],
+      "measured_source_fatbin_sha256": "6949db03973b163662c5370e4f24cc2109119a9c472e41d4932f50e3ea823dc2",
+      "release_source_fatbin_sha256": "6949db03973b163662c5370e4f24cc2109119a9c472e41d4932f50e3ea823dc2",
+      "identical": true
+    },
+    {
+      "kernel": "ptx_wide_quant.cu",
+      "flags": [
+        "-O3",
+        "-std=c++20",
+        "-Xcompiler",
+        "-fPIC",
+        "-shared",
+        "-gencode",
+        "arch=compute_103a,code=sm_103a",
+        "--use_fast_math"
+      ],
+      "measured_source_fatbin_sha256": "aab66ad89c0d72869142f8fc4d36dfaef43f804ffd7cd8292ce244195864c925",
+      "release_source_fatbin_sha256": "aab66ad89c0d72869142f8fc4d36dfaef43f804ffd7cd8292ce244195864c925",
+      "identical": true
+    },
+    {
+      "kernel": "ptx_router_64.cu",
+      "flags": [
+        "-O3",
+        "-std=c++20",
+        "-Xcompiler",
+        "-fPIC",
+        "-shared",
+        "-gencode",
+        "arch=compute_103a,code=sm_103a",
+        "--use_fast_math"
+      ],
+      "measured_source_fatbin_sha256": "704eacd4098e9a2b19114bacb51ace42924a218d547aabcd183e63fe106bdf97",
+      "release_source_fatbin_sha256": "704eacd4098e9a2b19114bacb51ace42924a218d547aabcd183e63fe106bdf97",
+      "identical": true
+    },
+    {
+      "kernel": "ptx_final_64.cu",
+      "flags": [
+        "-O3",
+        "-std=c++20",
+        "-Xcompiler",
+        "-fPIC",
+        "-shared",
+        "-gencode",
+        "arch=compute_103a,code=sm_103a",
+        "--use_fast_math"
+      ],
+      "measured_source_fatbin_sha256": "b95f3d3082fb7d427ad79fac239347169025d95b0c4a6b399676a7a795fb9e52",
+      "release_source_fatbin_sha256": "b95f3d3082fb7d427ad79fac239347169025d95b0c4a6b399676a7a795fb9e52",
+      "identical": true
+    },
+    {
+      "kernel": "b1_prescan_ptx.cu",
+      "flags": [
+        "-O3",
+        "-std=c++20",
+        "-Xcompiler",
+        "-fPIC",
+        "-shared",
+        "-gencode",
+        "arch=compute_103a,code=sm_103a"
+      ],
+      "measured_source_fatbin_sha256": "e6ca9f7ac1fb2b9c4fde16b813d1d350efdf1a85d03e258dc3354d3707225d30",
+      "release_source_fatbin_sha256": "e6ca9f7ac1fb2b9c4fde16b813d1d350efdf1a85d03e258dc3354d3707225d30",
+      "identical": true
+    },
+    {
+      "kernel": "b3_sparse_mqa_ptx.cu",
+      "flags": [
+        "-O3",
+        "-std=c++17",
+        "-Xcompiler",
+        "-fPIC",
+        "-shared",
+        "-gencode",
+        "arch=compute_103a,code=sm_103a"
+      ],
+      "measured_source_fatbin_sha256": "de6b8161999292c49de1ae39ba1abf2441ef27fb381143493921ed9f598357e0",
+      "release_source_fatbin_sha256": "de6b8161999292c49de1ae39ba1abf2441ef27fb381143493921ed9f598357e0",
+      "identical": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.
+# Copyright 2026 Hoid Inc
+# SPDX-License-Identifier: Apache-2.0
+            # Keep the prefill graph and first set of decode graphs intact.
+            # Like adaptive speculation, a second set of graphs gets independent
+            # attention backends. Widths, chain buffers and target stay identical.
+            assert not get_spec().speculative_adaptive
+            head = self.draft_runner.model.logits_processor
+            assert head.selected is not None
+            self._m5_heads = [self._m5_state()]
+            head.selected = None
+            self.init_attention_backend()
+            self._capture_cuda_graphs()
+            self._m5_heads.append(self._m5_state())
+            self._m5_full = True
+            self._m5_select(False)
+            logger.info("M5 dual graph static/full draft capture ready")
+

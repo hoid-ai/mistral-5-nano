@@ -1,0 +1,10 @@
+{
+  "all_files_byte_identical": true,
+  "python_tree_sha256": "8174843f46fe16030b5e1c3838937c03e3c55db7b8c818368092f7b8accad3f9",
+  "file_count": 15183,
+  "sglang_commit": "18d1810b87b183902d357d70e200fa4756aca8c8",
+  "all_installer_data_objects_identical": true,
+  "all_installed_kernel_bytes_identical": true,
+  "binary_equivalence_across_toolchains_tested": false,
+  "measured_installer_sha256": "6d5a876191cac6a2eeebcda3d7eef42eec44478af849d6ebb510453ac8ddde80"
+}

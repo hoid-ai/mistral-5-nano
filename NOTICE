@@ -1,0 +1,29 @@
+Mistral 5 Nano
+Copyright 2026 Hoid Inc.
+
+Hoid's kernels, integration code and modifications are offered under Apache-2.0.
+Upstream works retain their own licences and notices.
+
+SGLang: Copyright 2023-2024 SGLang Team. Apache-2.0.
+vLLM: Copyright contributors to the vLLM project. Apache-2.0.
+The packed causal-convolution implementations are adapted from vLLM and
+causal-conv1d: Copyright (c) 2024, Tri Dao. The upstream causal-conv1d
+licence is BSD-3-Clause; both upstream notice sets are retained.
+FlashMLA: Copyright (c) 2025 DeepSeek. MIT.
+FlashInfer: Apache-2.0, with its additional upstream notices preserved in
+licenses/FlashInfer-Apache-2.0.txt.
+CUTLASS: BSD-3-Clause; see the retained NVIDIA notice in licenses/.
+CuTe DSL 4.8.0: separate NVIDIA Software License Agreement; exact licence
+retained in licenses/nvidia-cutlass-dsl-LICENSE.
+InferenceX and agentx-harness: Apache-2.0; the latter includes additional
+third-party notices retained in licenses/agentx-harness-ATTRIBUTIONS.md.
+
+Hoid's modifications include packed convolution, speculative proposal
+shortlisting, tokenizer caching, model integration and custom GPU kernels.
+Upstream headers are retained on modified sources. The optional reproduction
+patch retains vLLM Apache-2.0 source notices and contains experimental changes
+from the pinned unmerged comparison head. See licenses/README.md for provenance.
+
+This repository distributes source and build recipes. It does not distribute
+model weights, benchmark traces, prebuilt wheels or container images. Model
+rights and downloaded dependencies have separate licence terms.

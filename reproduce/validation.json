@@ -1,0 +1,42 @@
+{
+  "date_utc": "2026-12-29",
+  "hardware": "1x NVIDIA B300 SXM6 AC",
+  "driver": "620.70.10",
+  "cuda": "13.4.59",
+  "requested_cpus": 16,
+  "requested_ram_gib": 256,
+  "peak_ram_measured": false,
+  "image_build_seconds": 570.94,
+  "server_ready_seconds": 814.5023124217987,
+  "client_wall_seconds": 1420.8488357067108,
+  "configured_duration_seconds": 1200,
+  "profiling_duration_seconds": 1221.49516,
+  "successful_requests": 245,
+  "model_bytes": 63329305353,
+  "major_container_directories_apparent_bytes": 51979090602,
+  "mutable_root_used_bytes": 12559290368,
+  "dataset_revision": "23f152f6f0f9399a85901b89a6458def0ef16729",
+  "observed": {
+    "engine": "hoid",
+    "users": 4,
+    "runs": 1,
+    "p90_intvty": 527.65467,
+    "output_tput_tps": 272.25487,
+    "p90_ttft_s": 0.28193,
+    "errors": 0
+  },
+  "historical_reference": {
+    "engine": "hoid",
+    "users": 4,
+    "drafts": 3,
+    "runs": 1,
+    "p90_intvty": 507.13135,
+    "output_tput_tps": 280.11583,
+    "p90_ttft_s": 0.29597,
+    "errors": 0
+  },
+  "included_in_historical_tables": false,
+  "api_check_passed": true,
+  "local_benchmark_passed": true,
+  "capture_check_eager_fallback": 0
+}

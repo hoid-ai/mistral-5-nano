@@ -1,0 +1,16 @@
+# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.
+# Copyright 2026 Hoid Inc
+# SPDX-License-Identifier: Apache-2.0
+                )
+            elif (
+                self._lex_draft and decode is None and max_len is None and not packed
+                and self.index_topk == 2048 and not self.ordered and not fmha
+                and (forward_batch.forward_mode.is_decode() or forward_batch.forward_mode.is_draft_extend_v2())
+            ):
+                # Unpacked draft queries score independent page rows, just as
+                # target verify does. Use the same cluster top-k as verify.
+                from sglang.kernels.ops.attention.dsv4.topk import plan_topk_v2
+                topk_transform_paged_v2(
+                    scores, context_lens,
+                    page_table[part] if forward_batch.forward_mode.is_decode() else page_table[requests],
+                    slots[part], INDEX_PAGE, plan_topk_v2(context_lens),

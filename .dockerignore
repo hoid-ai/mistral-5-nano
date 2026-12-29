@@ -1,0 +1,13 @@
+.git
+.venv
+.cache
+__pycache__
+**/__pycache__
+results
+model
+weights
+**/*.safetensors
+**/*.whl
+**/*.so
+**/*.o
+**/*.cubin

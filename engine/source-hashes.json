@@ -1,0 +1,212 @@
+[
+  {
+    "file": "sources/base/engine.py",
+    "installed_sha256": "ee559efad871359be76d35105f4db8d582a40b4a5c238253ba74f385f578cea7",
+    "sha256": "775bdd0e878820c36b5b26104819dc1477a86750a7b3865f93f874de810a8139",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/base/serve2.sh",
+    "installed_sha256": "19171e76f531bb867ac20f41f642dddb1f37f17014868b1ab71e8d61e732f93f",
+    "sha256": "9f24eb6240fab6acba0e8ff7856b91cc0d3a7d756acb33efa2231a266de2dbca",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/base/python/sglang/srt/managers/_ax_phs.py",
+    "installed_sha256": "437086c64f8228e3c3ea31d46c4edf43eeffdacc0d87e2c9e79ab5bd96bb528c",
+    "sha256": "564fa2653b5d2bd7dc9d08133767593468d0cf59f2347adb90b9ab55d63fa405",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n"
+  },
+  {
+    "file": "sources/base/python/sglang/srt/managers/_ax_phsgap.py",
+    "installed_sha256": "e93ec608c71b8de59e898a481285d4932aff9d11fc79aea900cdaf8930572e9e",
+    "sha256": "48d9f639aecbf6eaf529a2a18f8c3ac50d3c2f3f5b0b372ed95978829d7d7076",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n"
+  },
+  {
+    "file": "sources/base/python/sglang/srt/managers/_ax_bake.py",
+    "installed_sha256": "ea077490ca441849bd4149d385109833fb1d91c22c09da32555c5e0cdac96f31",
+    "sha256": "d525b9de2a33ca5e8f876b79492b58483d46a692cb9098d79ae1c2c2eaf49dfb",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/base/python/sglang/srt/managers/_prewarm.py",
+    "installed_sha256": "107ba79448ab537f98255cc542bff30c9fad618e14b4305d4e11b7adbd66078f",
+    "sha256": "b489bf1196b0c31ff336c4b6b31cc2469ce2baf9dd1c7c9f41040b715fa2c4da",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/base/python/sglang/srt/managers/_jitwarm.py",
+    "installed_sha256": "628862680b428364c8c12fa86a6174c4968ebb876b0e93caf17ae4c8a1b8c56d",
+    "sha256": "0a366e2b9bf8518321de91e57528a8b675deedcca9ab8eca9f951293cf1dbe87",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ax_moe/fi_group.cuh",
+    "installed_sha256": "0256a90e73352274e76cffa95445d8f21895e4c976d69f4147f10cd1c35bbe7c",
+    "sha256": "71d7f62b5e90aedc3796e54104c82b600b442f07d92b108b1c7a3d2c7ba30f21",
+    "distribution_notice": "// Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n// Copyright 2026 Hoid Inc\n// SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ax_moe/sharedmx.py",
+    "installed_sha256": "0725cac1476ac78a752d5ca4215731000715d79e6e8eae9a9d3a61e88362cab2",
+    "sha256": "e7748e8f527c3094fbbb88a37f61b0c49702d07856a9f95859130c04b8b406e1",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ax_moe/final.cuh",
+    "installed_sha256": "1b9f5b4ae311eda5b91ae331fefcda02fb06f6c3f309a579b16ec1b24c81cae3",
+    "sha256": "1f83316b0f155562c21ba378bc03e1a506899ab1c16fb697022bded0651a5a57",
+    "distribution_notice": "// Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n// Copyright 2026 Hoid Inc\n// SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/nemotron_shortcut.py",
+    "installed_sha256": "1c59394108e18a60f90e8e1ef45243cd29ed8e05d864ec39e57540ca66f6996a",
+    "sha256": "bd019b9bda24b32a517777ed2459d88423eaf22544521b0ed093fd1d0be9e75f",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ptx_ultra/ptx_wide_quant.cu",
+    "installed_sha256": "2b900d43f07a08de6a66978f37a2e413222d7f7fe9db5b29fc5ba1809f214b3d",
+    "sha256": "0c7f0e92c91060794c02e23e4089ca107f30d8447d9889ecc7565cf50c2e1ee2",
+    "distribution_notice": "// Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n// Copyright 2026 Hoid Inc\n// SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ax_moe/router_grouped.py",
+    "installed_sha256": "3670f0ef1280ec9e7728a706fa5fd456b910b26a7bdb0c10fe06f3ae41d2e0ca",
+    "sha256": "ef0040b607789e5d193ba58d55cee1a8485bd0814f22cf94d735e2f2e9a83e5b",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ptx_ultra/ptx_mxfp8_mlp_v4.cu",
+    "installed_sha256": "413c968506e1c671d6f9fb6a9315636797a1a03557841667834ad2cb2ceb9224",
+    "sha256": "5ed38c5d84209daed1660f4969cd2209f6eeb090668ca0e75d107050a2693ff2",
+    "distribution_notice": "// Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n// Copyright 2026 Hoid Inc\n// SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ax_moe/dispatch.py",
+    "installed_sha256": "4a9e690a2d650a127ac2d70041148c550b9a6de3270931dfbb91d4f85cfbaa50",
+    "sha256": "609e3f35466bce1f6bf1322ef3a7290d2d2d87c484fa3f4334de2272f75c0e0b",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ptx_ultra/b3_sparse_mqa_ptx.cu",
+    "installed_sha256": "57f54c11241470ec30dc7429b2793ed603909ba2bddbdf056caba6b3dceac33a",
+    "sha256": "242d0b344c04e7c5577c9f8485af02605c5ebe82fc452e1c07bbd6202c125c3d",
+    "distribution_notice": "// Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n// Copyright 2026 Hoid Inc\n// SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ax_moe/final.py",
+    "installed_sha256": "5f0ba2daef8c75f962c68f2e9b50cdd6dbf064b2aab36ec7b1b5041dd7349683",
+    "sha256": "af8667597ba15f01ceab206c939c8cb0e76889bd1d13d17fdcfdce79f4c6b55d",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ptx_ultra/runtime.py",
+    "installed_sha256": "69bba24fe4f3f9a767b5b0b383c11d97406bac074a4b1d5dfa21979901aec090",
+    "sha256": "45857af2141cca2e046545e5653e0bc4b035b54de03ac397dab3bfc3cfbc287e",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/layers/attention/sparse_mqa_backend.py",
+    "installed_sha256": "6f921460837afee6036c23ba11e407c87ab7d37cd4ad3a3e8d6b612544166873",
+    "sha256": "694ddd9cfae6f1e23bec30100665ff396eb2c1155049d4af40cf0fb49a329108",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ax_moe/router_grouped.cuh",
+    "installed_sha256": "82ddf096e21b8a7206f956fd9135af91313d09b13d845d54753968d9a725f360",
+    "sha256": "8443390ebe669df1239f34ec1ac106f1d391ae90c46ab69379a7ecb81eba2e65",
+    "distribution_notice": "// Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n// Copyright 2026 Hoid Inc\n// SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ax_moe/fiopt.py",
+    "installed_sha256": "96fe6de3365029b873eaec94b5ab39bd7fba61c2cdc93e1220cb70f392fb5b1e",
+    "sha256": "9657303876b4eebbb1d24e046f5eeffd05671c5c5837c34f940142eb32e07a36",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/nemotron_shortcut-variant-2.py",
+    "installed_sha256": "bd7538e19caded769f9b3599742b159a4bc92f26d73f40afc589bfd84129ba68",
+    "sha256": "f5dc557b6ffc26858ff2dc93239df2ebdaf4e3d192aacce3818727e1026b8a86",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ptx_ultra/ptx_router_64.cu",
+    "installed_sha256": "df056f49d886cea5ef9bc97c90bc0645e902e3d75d61983369c5ddb2a369b6f5",
+    "sha256": "87e212c7a90a5886e5c746d573621e97493c23803eebbad7f290133f837d4c37",
+    "distribution_notice": "// Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n// Copyright 2026 Hoid Inc\n// SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ax_moe/router_grouped.cu",
+    "installed_sha256": "e0554bf523ed03b7be490ee5c2f2e5ff573853717bb1df43989d4dc4b80eab23",
+    "sha256": "70542863461c756bdea2378d2dbccc710eca6f9e47566f5b6b70ffe8190a23c0",
+    "distribution_notice": "// Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n// Copyright 2026 Hoid Inc\n// SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/layers/attention/linear/mega_gdp.py",
+    "installed_sha256": "e21e08a35dc3134e64f5d9d85092a5f5d3a383a5b1d369c8b68cf16da624a8d2",
+    "sha256": "8e4df86585326beb35ff206cfbed854b09b82db0f57e40317a66f2cbfed9485b",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ax_moe/final.cu",
+    "installed_sha256": "e3d0be13dc2ee7be34d6ab8b2d6abeb6a53b67658547f148aaebd6824f2ea554",
+    "sha256": "7e911ffd91164b58a58a9fc52960a47f106713fa67713de183748617dea12f88",
+    "distribution_notice": "// Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n// Copyright 2026 Hoid Inc\n// SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ptx_ultra/b1_prescan_ptx.cu",
+    "installed_sha256": "ec93fa291062f17ecd2766516f1103c8d94e3c61f9087323793b54667c567a77",
+    "sha256": "fe6c3680bad035642fedd139686e35dba2f1cf0319c870e293da94e867c12cb1",
+    "distribution_notice": "// Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n// Copyright 2026 Hoid Inc\n// SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/layers/attention/linear/mega_gdp-variant-2.py",
+    "installed_sha256": "f07a7f2d93868c924fec190dc3e56d8f2e99a48aa4327d1f3b360866fff2183e",
+    "sha256": "a20b35a36616466072f5b0066d7a9f48ae289034b81b96a46971644ac75de13b",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/variants/python/sglang/srt/models/_ptx_ultra/ptx_final_64.cu",
+    "installed_sha256": "f74b4a52d8dcf3740efa5853c10ac70833bd63baa0e02ec048addc7edd4221ff",
+    "sha256": "d4e87d4b5652350eee7f933e9a18791e92aedee6e5a8a457788c1870c4046dcb",
+    "distribution_notice": "// Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n// Copyright 2026 Hoid Inc\n// SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/patches/python/sglang/srt/hf_transformers/mistral_utils.py.hunk-1.txt",
+    "installed_sha256": "64ad47ffe071869f96ca1626a9bb3c492ea8cea5b8f414b92e3877b8a7147dce",
+    "sha256": "14649ede790bc1bf5fc5070efa8f0897697d15f28bf0e60a43cb6835d2c5da23",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/patches/python/sglang/srt/layers/attention/sparse_mqa_backend.py.hunk-1.txt",
+    "installed_sha256": "352d5f4764fdc64ad2b04c414ea7885f00455b6c5089f265056945ec3a0e012c",
+    "sha256": "767e859fd15d2f429a35ae8948b02bee1cf67467fa9c9aa8f53dbc64e2c9f655",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/patches/python/sglang/srt/layers/attention/sparse_mqa_backend.py.hunk-2.txt",
+    "installed_sha256": "7494500364e2f7f3a422c1bc5711616c5d2d6e8705d60207cbd20e8b77141c12",
+    "sha256": "0e6f021274667e547b8ea08361485670893857c585f55f7926affebd41a9a041",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/patches/python/sglang/srt/models/mistral_large_5.py.hunk-1.txt",
+    "installed_sha256": "16afd543a50d57b9ebff34961cc73d98b8e2e8e7aea1f7ab999133f4440724f9",
+    "sha256": "cba40dd069fbaf26ccc5b18b43f2b06c0d3263eb758f9b5088dffe70c7779bc3",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/patches/python/sglang/srt/speculative/eagle_worker_v2.py.hunk-1.txt",
+    "installed_sha256": "d855217ffd8ac2422bcd15acad496bcfcd765cb36b580561075d35123839d046",
+    "sha256": "a6d7ef26eb53e1439b756e2c39949e306956e488c100051c3571a2c47b58fb38",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  },
+  {
+    "file": "sources/patches/python/sglang/srt/speculative/eagle_worker_v2.py.hunk-2.txt",
+    "installed_sha256": "11555da809c8ae82213e6c9f470244619cf2ef1b03c301eadf90ebc12d4235a1",
+    "sha256": "c381ecf5862e1441dd665a76ffa89aca06d3555224bcd90650a4860130d6b063",
+    "distribution_notice": "# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.\n# Copyright 2026 Hoid Inc\n# SPDX-License-Identifier: Apache-2.0\n"
+  }
+]

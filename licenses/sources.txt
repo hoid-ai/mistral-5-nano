@@ -1,0 +1,9 @@
+SGLang-Apache-2.0.txt https://raw.githubusercontent.com/sgl-project/sglang/18d1810b87b183902d357d70e200fa4756aca8c8/LICENSE
+vLLM-Apache-2.0.txt https://raw.githubusercontent.com/vllm-project/vllm/20a55dfe0f4bf30a7a519990d9515922264f5772/LICENSE
+causal-conv1d-BSD-3-Clause.txt https://raw.githubusercontent.com/Dao-AILab/causal-conv1d/main/LICENSE
+FlashMLA-MIT.txt https://raw.githubusercontent.com/sgl-project/FlashMLA/11b800c5f007bb8a9db222df26c30a821d097746/LICENSE
+FlashInfer-Apache-2.0.txt https://raw.githubusercontent.com/flashinfer-ai/flashinfer/v0.7.8/LICENSE
+CUTLASS-BSD-3-Clause.txt https://raw.githubusercontent.com/NVIDIA/cutlass/2c85f497547eb441f0fe80bfb0fb2e6f9add1719/LICENSE.txt
+InferenceX-Apache-2.0.txt https://raw.githubusercontent.com/SemiAnalysisAI/InferenceX/dc3e0018f4e00657b4359faba7659e379422b0f4/LICENSE
+causal-conv1d-AUTHORS https://raw.githubusercontent.com/Dao-AILab/causal-conv1d/main/AUTHORS
+nvidia-cutlass-dsl-LICENSE and agentx-harness-LICENSE/ATTRIBUTIONS.md were extracted verbatim from PyPI 4.8.0 and 1.1.3 wheels respectively.

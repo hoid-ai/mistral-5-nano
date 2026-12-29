@@ -1,0 +1,29 @@
+# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.
+# Copyright 2026 Hoid Inc
+# SPDX-License-Identifier: Apache-2.0
+
+    def _m5_state(self):
+        assert self.draft_extend_attn_backend is not None
+        return (self.draft_runner.model.logits_processor.selected,
+                self.draft_attn_backend, self.draft_extend_attn_backend,
+                self.cuda_graph_runner, self.cuda_graph_runner_for_draft_extend)
+
+    def _m5_select(self, full):
+        if full != self._m5_full:
+            (self.draft_runner.model.logits_processor.selected,
+             self.draft_attn_backend, self.draft_extend_attn_backend,
+             self.cuda_graph_runner, self.cuda_graph_runner_for_draft_extend) = self._m5_heads[int(full)]
+            self.draft_runner.draft_attn_backend = self.draft_attn_backend
+            self.draft_runner.attn_backend = self.draft_extend_attn_backend
+            self._m5_full = full
+
+    def _m5_route(self, batch):
+        if batch.forward_mode.is_extend() or batch.is_extend_in_batch:
+            self._m5_select(False)
+            non_ascii = self.draft_runner.model.logits_processor.non_ascii_ids
+            for req in batch.reqs:
+                ids = req.origin_input_ids[-1024:]
+                count = sum(i in non_ascii for i in ids)
+                req._m5_full = count >= 2 and count * 10 >= len(ids)
+        else:
+            self._m5_select(any(getattr(r, '_m5_full', True) for r in batch.reqs))

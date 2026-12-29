@@ -1,0 +1,20 @@
+# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.
+# Copyright 2026 Hoid Inc
+# SPDX-License-Identifier: Apache-2.0
+            # NEXTN top-1 target verify: each request contributes contiguous
+            # causal rows, with its longest context last (padding: all 1).
+            # Use DeepGEMM's native [batch, next_n] grouping to load each
+            # request's keys once. Keep per-row scores and top-k plans.
+            # Only when the entire batch fits one score tile; no split chains.
+            scan_width = 1
+            if (
+                mode.is_target_verify()
+                and self._group_verify
+                and not self._lex_draft
+                and getattr(forward_batch.spec_info, "topk", None) == 1
+                and planned
+                and count <= chunk
+                and forward_batch.spec_info.draft_token_num in (2, 3)
+                and not envs.SGLANG_FP8_PAGED_MQA_LOGITS_TORCH.get()
+            ):
+                scan_width = forward_batch.spec_info.draft_token_num

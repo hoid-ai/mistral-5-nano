@@ -1,0 +1,279 @@
+{
+  "e21e08a35dc3134e64f5d9d85092a5f5d3a383a5b1d369c8b68cf16da624a8d2": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/layers/attention/linear/mega_gdp.py"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/layers/attention/linear/mega_gdp.py"
+  },
+  "c567a41a670c44b3dcb2e8f09b468a41cf7b7f3ce7ec5db34bc94e2fe95a3dba": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/models/_ax_moe/__init__.py"
+      },
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ax_moe/__init__.py"
+      }
+    ],
+    "source": null
+  },
+  "a2eab3ac07beca41030c33f450af2542ed4f4758f22b841a4d65f41df2a5523b": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/models/_ax_moe/build.py"
+      },
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ax_moe/build.py"
+      }
+    ],
+    "source": null
+  },
+  "4a9e690a2d650a127ac2d70041148c550b9a6de3270931dfbb91d4f85cfbaa50": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/models/_ax_moe/dispatch.py"
+      },
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ax_moe/dispatch.py"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ax_moe/dispatch.py"
+  },
+  "0256a90e73352274e76cffa95445d8f21895e4c976d69f4147f10cd1c35bbe7c": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/models/_ax_moe/fi_group.cuh"
+      },
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ax_moe/fi_group.cuh"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ax_moe/fi_group.cuh"
+  },
+  "e3d0be13dc2ee7be34d6ab8b2d6abeb6a53b67658547f148aaebd6824f2ea554": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/models/_ax_moe/final.cu"
+      },
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ax_moe/final.cu"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ax_moe/final.cu"
+  },
+  "1b9f5b4ae311eda5b91ae331fefcda02fb06f6c3f309a579b16ec1b24c81cae3": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/models/_ax_moe/final.cuh"
+      },
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ax_moe/final.cuh"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ax_moe/final.cuh"
+  },
+  "5f0ba2daef8c75f962c68f2e9b50cdd6dbf064b2aab36ec7b1b5041dd7349683": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/models/_ax_moe/final.py"
+      },
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ax_moe/final.py"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ax_moe/final.py"
+  },
+  "96fe6de3365029b873eaec94b5ab39bd7fba61c2cdc93e1220cb70f392fb5b1e": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/models/_ax_moe/fiopt.py"
+      },
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ax_moe/fiopt.py"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ax_moe/fiopt.py"
+  },
+  "e0554bf523ed03b7be490ee5c2f2e5ff573853717bb1df43989d4dc4b80eab23": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/models/_ax_moe/router_grouped.cu"
+      },
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ax_moe/router_grouped.cu"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ax_moe/router_grouped.cu"
+  },
+  "82ddf096e21b8a7206f956fd9135af91313d09b13d845d54753968d9a725f360": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/models/_ax_moe/router_grouped.cuh"
+      },
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ax_moe/router_grouped.cuh"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ax_moe/router_grouped.cuh"
+  },
+  "3670f0ef1280ec9e7728a706fa5fd456b910b26a7bdb0c10fe06f3ae41d2e0ca": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/models/_ax_moe/router_grouped.py"
+      },
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ax_moe/router_grouped.py"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ax_moe/router_grouped.py"
+  },
+  "0725cac1476ac78a752d5ca4215731000715d79e6e8eae9a9d3a61e88362cab2": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/models/_ax_moe/sharedmx.py"
+      },
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ax_moe/sharedmx.py"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ax_moe/sharedmx.py"
+  },
+  "bd7538e19caded769f9b3599742b159a4bc92f26d73f40afc589bfd84129ba68": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/models/nemotron_shortcut.py"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/nemotron_shortcut-variant-2.py"
+  },
+  "6f921460837afee6036c23ba11e407c87ab7d37cd4ad3a3e8d6b612544166873": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid",
+        "destination": "python/sglang/srt/layers/attention/sparse_mqa_backend.py"
+      },
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/layers/attention/sparse_mqa_backend.py"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/layers/attention/sparse_mqa_backend.py"
+  },
+  "f07a7f2d93868c924fec190dc3e56d8f2e99a48aa4327d1f3b360866fff2183e": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/layers/attention/linear/mega_gdp.py"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/layers/attention/linear/mega_gdp-variant-2.py"
+  },
+  "1c59394108e18a60f90e8e1ef45243cd29ed8e05d864ec39e57540ca66f6996a": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/nemotron_shortcut.py"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/nemotron_shortcut.py"
+  },
+  "d148eb0cd42bc8e5a0dd923044639b788a59caf9fc99f2fd0ae4984650a101db": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ptx_ultra/__init__.py"
+      }
+    ],
+    "source": null
+  },
+  "69bba24fe4f3f9a767b5b0b383c11d97406bac074a4b1d5dfa21979901aec090": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ptx_ultra/runtime.py"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ptx_ultra/runtime.py"
+  },
+  "413c968506e1c671d6f9fb6a9315636797a1a03557841667834ad2cb2ceb9224": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ptx_ultra/ptx_mxfp8_mlp_v4.cu"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ptx_ultra/ptx_mxfp8_mlp_v4.cu"
+  },
+  "2b900d43f07a08de6a66978f37a2e413222d7f7fe9db5b29fc5ba1809f214b3d": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ptx_ultra/ptx_wide_quant.cu"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ptx_ultra/ptx_wide_quant.cu"
+  },
+  "df056f49d886cea5ef9bc97c90bc0645e902e3d75d61983369c5ddb2a369b6f5": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ptx_ultra/ptx_router_64.cu"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ptx_ultra/ptx_router_64.cu"
+  },
+  "f74b4a52d8dcf3740efa5853c10ac70833bd63baa0e02ec048addc7edd4221ff": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ptx_ultra/ptx_final_64.cu"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ptx_ultra/ptx_final_64.cu"
+  },
+  "ec93fa291062f17ecd2766516f1103c8d94e3c61f9087323793b54667c567a77": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ptx_ultra/b1_prescan_ptx.cu"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ptx_ultra/b1_prescan_ptx.cu"
+  },
+  "57f54c11241470ec30dc7429b2793ed603909ba2bddbdf056caba6b3dceac33a": {
+    "destinations": [
+      {
+        "variant": "gdp,moe,index,moe8,moe16,hybrid,ptx",
+        "destination": "python/sglang/srt/models/_ptx_ultra/b3_sparse_mqa_ptx.cu"
+      }
+    ],
+    "source": "sources/variants/python/sglang/srt/models/_ptx_ultra/b3_sparse_mqa_ptx.cu"
+  }
+}

@@ -1,0 +1,52 @@
+# Modified by Hoid Inc, 2026. Distribution notice; removed during installation.
+# Copyright 2026 Hoid Inc
+# SPDX-License-Identifier: Apache-2.0
+class M5ProposalProcessor(LogitsProcessor):
+    """Use a packed subset of original BF16 rows to score NEXTN proposals."""
+
+    selected = None
+
+    @torch.no_grad()
+    def init_proposals(self, head):
+        import base64, json, os
+        path = os.getenv("M5_DRAFT_TEK")
+        if not path:
+            return
+        with open(path, encoding="utf-8") as f:
+            tek = json.load(f)
+        start = tek["config"]["default_num_special_tokens"]
+        assert start + len(tek["vocab"]) == self.vocab_size
+        prefix = int(os.getenv("M5_PREFIX", "8192"))
+        count = int(os.getenv("M5_STATIC", "49152"))
+        assert start <= prefix <= count and count % 256 == 0
+        self.non_ascii_ids = frozenset(
+            i for i,t in enumerate(tek["vocab"],start)
+            if not base64.b64decode(t["token_bytes"]).isascii()
+        )
+        keep = list(range(prefix))
+        for i, token in enumerate(tek["vocab"], start):
+            assert token["rank"] == i - start
+            if len(keep) == count:
+                break
+            if i >= prefix and base64.b64decode(token["token_bytes"]).isascii():
+                keep.append(i)
+        assert len(keep) == count
+        w = head.weight
+        assert w.shape[0] == self.vocab_size and w.dtype == torch.bfloat16
+        self.selected = torch.tensor(sorted(keep), device=w.device, dtype=torch.long)
+        self.packed = w.index_select(0, self.selected)
+        print("M5 static draft vocabulary:", self.packed.shape, "FP32 flags:", self.use_fp32_lm_head, self.use_fp32_lm_head_output, flush=True)
+
+    def _compute_lm_head(self, hidden_states, lm_head, embedding_bias=None, *, out=None):
+        if self.selected is None:
+            return super()._compute_lm_head(hidden_states, lm_head, embedding_bias, out=out)
+        assert embedding_bias is None
+        x = hidden_states.to(self.packed.dtype)
+        if self.use_fp32_lm_head or self.use_fp32_lm_head_output:
+            scores = torch.mm(x, self.packed.T, out_dtype=torch.float32)
+        else:
+            scores = torch.nn.functional.linear(x, self.packed)
+        full = scores.new_full((*scores.shape[:-1], self.vocab_size), -float("inf"))
+        return full.scatter_(-1, self.selected.expand_as(scores), scores)
+
+
