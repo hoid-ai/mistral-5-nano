@@ -1,4 +1,4 @@
-# Mistral 5 Nano on 1× NVIDIA B300
+# Blazing fast Mistral 5 Nano
 
 > **Disclaimer:** This repo is experimental, not heavily tested in production. It is a research engine for **one NVIDIA B300**.
 
