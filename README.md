@@ -1,6 +1,5 @@
 # Blazing fast Mistral 5 Nano
 
-> **Disclaimer:** This repo is experimental, not heavily tested in production. It is a research engine for **one NVIDIA B300**.
 
 ![AgentX comparison at 1–32 users on one NVIDIA B300](assets/agentx.png)
 
